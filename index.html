@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="sr-Latn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aqua Centar | Projektovanje i izgradnja bazena, Beograd</title>
+<meta name="description" content="Projektujemo i gradimo porodične i javne bazene od 2003. godine. Rekonstrukcija, bazenska oprema i servis. Prvi izlazak na teren i idejno rešenje su besplatni.">
+<link rel="canonical" href="https://bazeni.aquacentar.rs/">
+<meta name="theme-color" content="#0B3C5D">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="sr_RS">
+<meta property="og:title" content="Aqua Centar | Projektovanje i izgradnja bazena">
+<meta property="og:description" content="Porodični i javni bazeni od 2003. godine. Prvi izlazak na teren i idejno rešenje su besplatni.">
+<meta property="og:url" content="https://predragaiwebdesign-hue.github.io/aquacentar/">
+<meta property="og:image" content="https://predragaiwebdesign-hue.github.io/aquacentar/images/hero.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%230B3C5D' d='M0 0h32v32H0z'/%3E%3Cpath fill='%231FB5C9' d='M5 8h7v5h6v5h9v9H5z'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/redhatdisplay-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="images/hero-mobilni.webp" media="(max-width:759px)">
+<link rel="preload" as="image" href="images/hero.webp" media="(min-width:760px)">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"Aqua Centar","legalName":"Aqua Centar S.Z.R. Darko Ferk PR","url":"https://bazeni.aquacentar.rs/","image":"https://predragaiwebdesign-hue.github.io/aquacentar/images/hero.webp","foundingDate":"2003","telephone":["+381112278052","+381612211091","+381638107404"],"email":"office@aquacentar.rs","address":{"@type":"PostalAddress","streetAddress":"Jurija Gagarina 84/1","postalCode":"11073","addressLocality":"Novi Beograd","addressCountry":"RS"},"sameAs":["https://www.facebook.com/aquacentar","https://www.youtube.com/aquacbg"]}
+</script>
+<style>
+@font-face{font-family:"Red Hat Display";src:url(fonts/redhatdisplay-latin-ext.woff2) format("woff2");font-weight:500 800;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C4}
+@font-face{font-family:"Red Hat Display";src:url(fonts/redhatdisplay-latin.woff2) format("woff2");font-weight:500 800;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:Inter;src:url(fonts/inter-latin-ext.woff2) format("woff2");font-weight:400 600;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C4}
+@font-face{font-family:Inter;src:url(fonts/inter-latin.woff2) format("woff2");font-weight:400 600;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+
+:root{
+  --more:#0B3C5D; --dubina:#072B44; --voda:#1FB5C9; --plicak:#D5EEF0; --pesak:#F7F5F0; --kamen:#E4DFD3; --tekst:#1A2330; --tisi:#4A5665;
+  --ivica:clamp(1.25rem,4.4vw,5rem);
+  --razmak:clamp(5rem,10vw,9.5rem);
+  --naslov:"Red Hat Display",system-ui,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:5.5rem;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--pesak);color:var(--tekst);font:400 1.0625rem/1.6 Inter,system-ui,sans-serif}
+img,svg{display:block;max-width:100%}
+img{height:auto}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}
+ul,ol{list-style:none}
+h1,h2,h3{font-family:var(--naslov);line-height:1.05;letter-spacing:-.022em;text-wrap:balance;color:var(--more)}
+h2{font-size:clamp(2.1rem,4.6vw,4rem);font-weight:800}
+h3{font-size:clamp(1.45rem,2.1vw,1.9rem);font-weight:700;line-height:1.15;letter-spacing:-.015em}
+a{color:inherit}
+p{text-wrap:pretty;max-width:62ch}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--voda);outline-offset:3px}
+.tamno :focus-visible,.pregled :focus-visible{outline-color:#fff}
+.preskoci{position:absolute;left:1rem;top:-5rem;background:#fff;color:var(--more);padding:.8rem 1.2rem;z-index:100}
+.preskoci:focus{top:1rem}
+.skriveno{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+.dugme{display:inline-flex;align-items:center;justify-content:center;min-height:3.25rem;padding:.8rem 1.5rem;background:var(--voda);color:#0A2233;border:0;font-family:var(--naslov);font-weight:700;font-size:1.0625rem;line-height:1.2;text-decoration:none;text-align:center;transition:background .2s,color .2s}
+.dugme:hover{background:#fff}
+.svetlo .dugme:hover{background:var(--more);color:#fff}
+.veza{font-family:var(--naslov);font-weight:700;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.3em;text-decoration-color:var(--voda);transition:text-decoration-color .2s}
+.veza:hover{text-decoration-color:currentColor}
+
+/* Zaglavlje */
+.zaglavlje{position:sticky;top:0;z-index:50;background:var(--more);color:#fff}
+.zaglavlje .red{display:flex;align-items:center;gap:1.5rem;min-height:4.5rem;padding:0 var(--ivica)}
+.logo{flex:none;padding:.6rem 0}
+.logo img{width:154px;height:auto}
+.meni{margin-left:auto}
+.meni ul{display:flex;gap:clamp(.9rem,1.5vw,1.6rem)}
+.meni a{display:block;padding:.6rem 0;text-decoration:none;font-size:.97rem;font-weight:500;box-shadow:inset 0 0 0 var(--voda);transition:box-shadow .2s}
+.meni a:hover{box-shadow:inset 0 -3px 0 var(--voda)}
+.tel{font-family:var(--naslov);font-weight:700;text-decoration:none;white-space:nowrap}
+.tel:hover{text-decoration:underline;text-underline-offset:.3em}
+.zaglavlje .dugme{min-height:2.9rem;padding:.6rem 1.1rem;font-size:.97rem}
+.otvori{display:none;margin-left:auto;background:none;border:0;color:#fff;font-family:var(--naslov);font-weight:700;min-height:2.9rem;padding:0 .2rem;align-items:center;gap:.7rem}
+.otvori i{display:block;width:1.6rem;height:.75rem;border-block:2px solid;transition:height .2s}
+.otvori[aria-expanded=true] i{height:2px;border-bottom:0}
+@media(max-width:1239px){
+  .otvori{display:flex}
+  .meni{position:absolute;inset:100% 0 auto;background:var(--dubina);padding:1rem var(--ivica) 2rem;max-height:calc(100dvh - 4.5rem);overflow:auto;visibility:hidden;opacity:0;transform:translateY(-.5rem);transition:.2s}
+  .meni.otvoren{visibility:visible;opacity:1;transform:none}
+  .meni ul{flex-direction:column;gap:0}
+  .meni li{border-bottom:1px solid #ffffff2e}
+  .meni a{font:700 1.35rem/1.2 var(--naslov);padding:.95rem 0}
+  .zaglavlje .red>.tel,.zaglavlje .red>.dugme{display:none}
+}
+@media(min-width:760px) and (max-width:1239px){.zaglavlje .red>.dugme{display:inline-flex;margin-left:auto}.otvori{margin-left:0;order:3}}
+
+/* Uvod */
+.uvod h1{padding:clamp(2rem,4.2vw,3.6rem) var(--ivica) clamp(1.6rem,3vw,2.6rem);font-size:clamp(2.45rem,4.9vw,5.6rem);font-weight:800;line-height:1;letter-spacing:-.035em}
+.uvod h1 span{display:block}
+.uvod .scena{position:relative}
+.uvod picture img{width:100%;height:clamp(20rem,31.2vw,40rem);object-fit:cover}
+.ponuda{background:var(--more);color:#fff;padding:clamp(1.75rem,2.6vw,2.75rem) var(--ivica) clamp(1.75rem,2.6vw,2.75rem) clamp(1.5rem,3vw,3rem)}
+.ponuda p{font-size:clamp(1.1rem,1.45vw,1.35rem);line-height:1.45;max-width:36ch}
+.ponuda div{display:flex;flex-wrap:wrap;align-items:center;gap:1.1rem 1.8rem;margin-top:1.5rem}
+.poverenje{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;gap:.5rem 1.5rem;padding:1.6rem 2rem 0 var(--ivica);font-family:var(--naslov);font-weight:700;line-height:1.3;color:var(--more)}
+@media(min-width:760px){
+  .ponuda{position:absolute;top:60%;right:0;width:44%;min-height:16rem}
+  .poverenje{width:56%;min-height:7.5rem;align-items:start}
+}
+@media(min-width:760px) and (max-width:1099px){.ponuda{width:50%}.poverenje{width:50%;grid-template-columns:1fr 1fr;min-height:12rem}}
+@media(max-width:759px){
+  .uvod picture img{height:auto;aspect-ratio:73/60}
+  .ponuda{padding-left:var(--ivica)}
+  .ponuda .dugme{width:100%}
+  .poverenje{grid-template-columns:1fr 1fr;padding-right:var(--ivica);font-size:1rem}
+}
+
+/* Tipovi bazena */
+.tipovi{padding:var(--razmak) var(--ivica) calc(var(--razmak) + 5rem)}
+.tipovi>header{display:grid;grid-template-columns:7fr 5fr;gap:2rem clamp(2rem,5vw,6rem);align-items:end;margin-bottom:clamp(2.5rem,5vw,4.5rem)}
+.tipovi>header p{font-size:1.15rem}
+.tipovi .niz{display:grid;grid-template-columns:7fr 5fr;gap:clamp(3rem,6vw,5.5rem) clamp(2rem,5vw,6rem)}
+.tip:nth-child(even){position:relative;top:6rem}
+.tip>img{width:100%;aspect-ratio:2/1;object-fit:cover}
+.tip:nth-child(even)>img{aspect-ratio:4/3}
+.tip .opis{display:grid;grid-template-columns:9.5rem 1fr;gap:1.6rem;margin-top:1.4rem}
+.tip p{margin:.5rem 0 .9rem}
+.presek figcaption{font-size:.85rem;line-height:1.35;color:var(--tisi);margin-top:.5rem}
+.presek svg{width:100%;background:#fff}
+@media(max-width:899px){
+  .tipovi{padding-bottom:var(--razmak)}
+  .tipovi>header,.tipovi .niz{grid-template-columns:1fr}
+  .tip:nth-child(even){top:0}
+  .tip:nth-child(n)>img{aspect-ratio:3/2;width:calc(100% + var(--ivica));max-width:none}
+  .tip:nth-child(even)>img{margin-left:calc(var(--ivica)*-1)}
+  .tip .opis{grid-template-columns:7.5rem 1fr;gap:1.2rem}
+}
+
+/* Kako radimo: silazak u bazen */
+.rad{background:#fff;padding:var(--razmak) 0 0}
+.rad>h2{padding:0 var(--ivica)}
+.stepenice{--h:3.6rem;display:grid;grid-template-columns:repeat(4,1fr);margin-top:2.5rem;position:relative;background:linear-gradient(#fff 5.4rem,var(--voda) 5.4rem,#138FA6 24rem)}
+.stepenice li{display:flex;flex-direction:column;padding-top:calc(var(--n)*var(--h))}
+.stepenice .broj{font:800 8.2rem/.74 var(--naslov);letter-spacing:-.05em;color:var(--more);padding:1.6rem 0 0 var(--ivica);margin-bottom:-.02em}
+.stepenice li+li .broj{padding-left:1.5rem}
+.stepenice .blok{flex:1;background:var(--pesak);border-top:.7rem solid var(--kamen);padding:1.6rem 1.5rem 2.75rem}
+.stepenice li+li .blok{border-left:.7rem solid var(--kamen)}
+.stepenice li:first-child .blok{padding-left:var(--ivica)}
+.stepenice p{margin-top:.6rem;font-size:1rem}
+@media(max-width:899px){
+  .stepenice{display:block;background:none}
+  .stepenice li{display:grid;grid-template-columns:calc(5rem + var(--n)*1.1rem) 1fr;padding:0}
+  .stepenice .broj,.stepenice li+li .broj{background:var(--voda);margin:0;padding:1.4rem 0 0 var(--ivica);font-size:4.6rem;line-height:.8}
+  .stepenice li:nth-child(n) .blok{border-left:.5rem solid var(--kamen);border-top:.5rem solid var(--kamen);padding:1.2rem var(--ivica) 1.8rem 1.2rem}
+}
+.saradnja{background:var(--pesak);padding:clamp(4rem,7vw,7rem) var(--ivica) var(--razmak);display:grid;grid-template-columns:5fr 7fr;gap:2.5rem clamp(2rem,5vw,6rem)}
+.saradnja .tekst p{margin-top:1rem}
+.saradnja .putni{border-left:.35rem solid var(--voda);padding-left:1.2rem;margin-top:1.8rem!important}
+.gradiliste{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem 1rem;align-content:start}
+.gradiliste img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.gradiliste figcaption{margin-top:.5rem;font-size:.95rem;color:var(--tisi)}
+@media(max-width:899px){.saradnja{grid-template-columns:1fr}}
+
+/* Zašto */
+.zasto{background:var(--dubina);color:#fff;display:grid;grid-template-columns:1fr 1fr}
+.zasto h2,.zasto h3{color:#fff}
+.zasto .slika{position:relative;min-height:26rem}
+.zasto .slika img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:40% 50%}
+.zasto .sadrzaj{padding:var(--razmak) var(--ivica) var(--razmak) clamp(1.5rem,5vw,5.5rem)}
+.zasto .firma{margin-top:1.4rem;color:#D6E4EC}
+.zasto dl{margin-top:2.6rem}
+.zasto dt{font:700 1.4rem/1.2 var(--naslov);color:#fff}
+.zasto dd{margin:.35rem 0 1.7rem;color:#D6E4EC;max-width:52ch}
+.zasto dd:last-child{margin-bottom:0}
+@media(max-width:899px){.zasto{grid-template-columns:1fr}.zasto .slika{min-height:0;aspect-ratio:4/3}.zasto .sadrzaj{padding:3.5rem var(--ivica) 4.5rem}}
+
+/* Usluge */
+.usluge{background:#fff;padding:var(--razmak) 0}
+.usluge>h2{padding:0 var(--ivica);max-width:17ch;box-sizing:content-box}
+.rekon{padding:3rem var(--ivica) 0;display:grid;grid-template-columns:4fr 4fr 4fr;gap:1.5rem clamp(1.25rem,2.4vw,2.5rem);align-items:end}
+.rekon p{margin:.8rem 0 1rem}
+.rekon figure img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.rekon figure+figure img{aspect-ratio:16/12}
+.rekon figcaption{font:700 1.05rem/1.2 var(--naslov);color:var(--more);margin-top:.6rem}
+.opustanje{display:grid;grid-template-columns:3fr 2fr;margin-top:clamp(4rem,7vw,7rem)}
+.opustanje article{display:flex;flex-direction:column}
+.opustanje img{width:100%;height:clamp(15rem,29vw,30rem);object-fit:cover}
+.opustanje div{padding:1.4rem var(--ivica) 0}
+.opustanje article+article div{padding-left:1.8rem}
+.opustanje p{margin-top:.5rem}
+.oprema{padding:clamp(4.5rem,8vw,8rem) var(--ivica) 0}
+.oprema>p{margin-top:.8rem}
+.oprema ul{display:grid;grid-template-columns:repeat(6,1fr);gap:2.5rem clamp(1rem,2.2vw,2.25rem);margin:2.5rem 0 0}
+.oprema li{display:flex;flex-direction:column;font-size:.97rem;line-height:1.45;color:var(--tisi)}
+.oprema img{height:8.5rem;width:100%;object-fit:contain;object-position:0 100%;margin-bottom:1rem}
+.oprema strong{font:700 1.1rem/1.25 var(--naslov);color:var(--more)}
+.dvoriste{margin:clamp(4.5rem,8vw,8rem) var(--ivica) 0;display:flex;flex-wrap:wrap;gap:2rem clamp(1.25rem,2.4vw,2.5rem);align-items:flex-start}
+.dvoriste>div{flex:1 1 14rem}
+.dvoriste>div p{margin-top:.8rem;max-width:40ch}
+.dvoriste figure{flex:0 1 300px}
+.dvoriste figure img{width:100%;aspect-ratio:30/19}
+.dvoriste figcaption{margin-top:.5rem;font-weight:600;font-size:.97rem}
+@media(max-width:1099px){.oprema ul{grid-template-columns:repeat(3,1fr)}.dvoriste>div{flex-basis:100%}.dvoriste figure{flex:1 1 6rem}}
+@media(max-width:759px){
+  .rekon{grid-template-columns:1fr 1fr}.rekon>div{grid-column:1/-1}
+  .rekon figure:nth-child(n) img{aspect-ratio:1}
+  .opustanje{grid-template-columns:1fr;gap:3rem}.opustanje img{height:auto;aspect-ratio:3/2}
+  .opustanje article+article div{padding-left:var(--ivica)}
+  .oprema ul{grid-template-columns:1fr 1fr}
+  .dvoriste{gap:1.5rem .8rem}.dvoriste figcaption{font-size:.9rem;line-height:1.35}
+}
+
+/* Galerija */
+.galerija{background:var(--more);color:#fff;padding:var(--razmak) var(--ivica)}
+.galerija h2{color:#fff}
+.filteri{display:flex;flex-wrap:wrap;gap:.2rem 1.9rem;margin:1.8rem 0 2.4rem}
+.filteri button{background:none;border:0;padding:.7rem 0;font:700 1.12rem/1.2 var(--naslov);color:#C9DCE7;box-shadow:inset 0 0 0 var(--voda);transition:.2s}
+.filteri button:hover{color:#fff}
+.filteri button[aria-pressed=true]{color:#fff;box-shadow:inset 0 -3px 0 var(--voda)}
+.radovi{display:grid;grid-template-columns:repeat(4,1fr);gap:2.2rem clamp(.8rem,1.5vw,1.5rem)}
+.radovi li[hidden]{display:none}
+.radovi a{display:block;text-decoration:none}
+.radovi .okvir{display:block;overflow:hidden;background:var(--dubina)}
+.radovi img{width:100%;aspect-ratio:8/5;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.radovi a:hover img{transform:scale(1.04)}
+.radovi strong,.radovi small{display:block}
+.radovi strong{font:700 1.05rem/1.3 var(--naslov);margin-top:.75rem}
+.radovi small{font-size:.95rem;color:#C9DCE7}
+.jos{margin-top:2.8rem}
+@media(max-width:1099px){.radovi{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:759px){.radovi{grid-template-columns:1fr 1fr;gap:1.6rem .9rem}.radovi strong{font-size:.98rem}}
+.pregled{border:0;padding:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:var(--dubina);color:#fff}
+.pregled[open]{display:grid;grid-template-rows:1fr auto}
+.pregled img{width:min(92vw,1200px);height:100%;min-height:0;max-height:calc(100dvh - 8rem);object-fit:contain;margin:auto;padding-top:4.5rem}
+.pregled .traka{display:flex;align-items:center;gap:1rem;padding:1rem var(--ivica) 1.4rem;min-height:6rem}
+.pregled p{flex:1;font-family:var(--naslov);font-weight:700;line-height:1.35}
+.pregled button{background:none;border:2px solid #ffffff80;color:#fff;min-width:3rem;height:3rem;display:grid;place-items:center;padding:0 .7rem;font-weight:600}
+.pregled button:hover{background:#fff;color:var(--more)}
+.pregled .zatvori{position:absolute;right:var(--ivica);top:1rem}
+.pregled svg{width:1.3rem}
+
+/* Proizvođači */
+.brendovi{padding:clamp(4rem,7vw,6.5rem) var(--ivica);background:#fff;display:grid;grid-template-columns:3fr 9fr;gap:1.2rem 3rem;align-items:baseline}
+.brendovi h2{font-size:1.25rem;letter-spacing:-.01em;line-height:1.35}
+.brendovi ul{display:flex;flex-wrap:wrap;gap:.2em .9em;font:600 clamp(1.5rem,2.15vw,2.4rem)/1.35 var(--naslov);letter-spacing:-.02em;color:var(--more)}
+@media(max-width:759px){.brendovi{grid-template-columns:1fr}}
+
+/* Kontakt */
+.kontakt{background:var(--plicak);padding:var(--razmak) var(--ivica)}
+.kontakt>p{margin-top:1.1rem;font-size:1.15rem}
+.kontakt .dva{display:grid;grid-template-columns:5fr 6fr;gap:3.5rem clamp(2rem,6vw,7rem);margin-top:clamp(2.5rem,4vw,4rem)}
+.podaci{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;gap:1.5rem 2rem;margin-top:clamp(2rem,3.5vw,3rem)}
+.podaci dt{font-size:.95rem;color:#38495A}
+.podaci dd{font:700 1.3rem/1.45 var(--naslov);color:var(--more)}
+.podaci a{text-decoration:none}.podaci a:hover{text-decoration:underline;text-underline-offset:.25em}
+.podaci dd a{display:inline-block;padding:.15rem 0}
+.skica{border:0;padding:0;min-width:0}
+.skica legend{font:700 1.45rem/1.2 var(--naslov);color:var(--more);padding:0}
+.skica>svg{width:100%;margin-top:1.1rem;background:var(--more)}
+.skica output{display:block;margin-top:.9rem;font-weight:600}
+.klizaci{display:grid;grid-template-columns:1fr 1fr;gap:1rem 1.5rem;margin-top:1.1rem}
+.klizaci label{font-weight:600;font-size:.97rem}
+.klizaci b{float:right;font-weight:600}
+.klizaci input[type=range]{width:100%;height:2.2rem;accent-color:var(--more);margin:0;display:block}
+.upit{display:grid;grid-template-columns:1fr 1fr;gap:1.3rem 1.2rem;align-content:start}
+.upit .ceo{grid-column:1/-1}
+.upit label{font-weight:600;font-size:.97rem;display:block}
+.polje,.klizaci select{width:100%;min-height:3.2rem;margin-top:.4rem;padding:.7rem .9rem;background:#fff;border:1px solid #6B8293;border-radius:0;display:block}
+.polje:focus{outline:3px solid var(--more);outline-offset:0}
+.polje[aria-invalid=true]{border:2px solid #A8201A}
+textarea.polje{min-height:9rem;resize:vertical}
+.greska{color:#A8201A;font-size:.93rem;font-weight:600;margin-top:.35rem}
+.greska:empty{display:none}
+.kvacica{display:flex!important;gap:.7rem;align-items:center;font-weight:400!important;min-height:2.75rem}
+.kvacica input{width:1.35rem;height:1.35rem;accent-color:var(--more);flex:none}
+.upit .dugme{background:var(--more);color:#fff}
+.upit .dugme:hover{background:var(--dubina)}
+.napomena{font-size:.95rem;color:#38495A}
+.stanje{background:#fff;padding:1.2rem 1.4rem;border-left:.35rem solid var(--more)}
+.stanje button{background:none;border:0;padding:.5rem 0;color:var(--more)}
+@media(max-width:899px){.kontakt .dva{grid-template-columns:1fr}.upit{order:-1}.podaci{grid-template-columns:1fr 1fr;justify-content:stretch}}
+@media(max-width:479px){.upit,.podaci{grid-template-columns:1fr}}
+
+/* Podnožje */
+.podnozje{background:var(--dubina);color:#fff;padding:4rem var(--ivica) 2rem}
+.podnozje img{width:190px}
+.podnozje .red{display:grid;grid-template-columns:5fr 2fr 3fr 2fr;gap:2.5rem}
+.podnozje p{margin-top:1.2rem;color:#D6E4EC;max-width:34ch}
+.podnozje li a,.podnozje address a{display:inline-block;padding:.35rem 0;text-decoration:none}
+.podnozje a:hover{text-decoration:underline;text-underline-offset:.25em}
+.podnozje address{font-style:normal;line-height:1.7}
+.podnozje .dno{display:flex;flex-wrap:wrap;gap:.6rem 2rem;margin-top:3.5rem;padding-top:1.4rem;border-top:1px solid #ffffff33;font-size:.95rem;color:#D6E4EC}
+.podnozje .dno span{margin-right:auto}
+@media(max-width:899px){.podnozje .red{grid-template-columns:1fr 1fr}.podnozje .red>:first-child,.podnozje address{grid-column:1/-1}.podnozje{padding-bottom:6.5rem}}
+
+.pozovi{display:none}
+@media(max-width:759px){
+  .pozovi{position:fixed;right:1rem;bottom:calc(1rem + env(safe-area-inset-bottom));z-index:40;display:inline-flex;gap:.6rem;box-shadow:0 0 0 3px #fff,0 8px 24px #072b4466;transition:transform .25s,visibility .25s}
+  .pozovi svg{width:1.25rem}
+  .pozovi.sakrij{transform:translateY(6rem);visibility:hidden}
+}
+
+/* Pokret: slike se pune odozdo, kao bazen */
+@media(prefers-reduced-motion:no-preference){
+  .js .puni{clip-path:inset(14% 0 0 0);transition:clip-path 1.1s cubic-bezier(.2,.7,.1,1)}
+  .js .puni.vidi{clip-path:inset(0)}
+}
+@media(prefers-reduced-motion:no-preference) and (min-width:900px){
+  .js .stepenice .broj{transform:translateY(-1.4rem);transition:transform .8s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--n)*.12s)}
+  .js .stepenice.vidi .broj{transform:none}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="preskoci" href="#sadrzaj">Pređite na sadržaj</a>
+
+<header class="zaglavlje tamno">
+  <div class="red">
+    <a class="logo" href="#pocetak" aria-label="Aqua Centar, početna strana"><img src="images/logo.png" width="274" height="37" alt="Aqua Centar"></a>
+    <button class="otvori" aria-expanded="false" aria-controls="meni"><span>Meni</span><i></i></button>
+    <nav class="meni" id="meni" aria-label="Glavna navigacija">
+      <ul>
+        <li><a href="#bazeni">Bazeni</a></li>
+        <li><a href="#izgradnja">Izgradnja</a></li>
+        <li><a href="#rekonstrukcija">Rekonstrukcija</a></li>
+        <li><a href="#oprema">Oprema</a></li>
+        <li><a href="#galerija">Galerija</a></li>
+        <li><a href="#o-nama">O nama</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+    </nav>
+    <a class="tel" href="tel:+381112278052">+381 11 22 78 052</a>
+    <a class="dugme" href="#upit">Zatražite besplatnu ponudu</a>
+  </div>
+</header>
+
+<main id="sadrzaj">
+
+<section class="uvod" id="pocetak">
+  <h1><span>Bazen po Vašoj meri,</span> <span>od ideje do prvog skoka u vodu</span></h1>
+  <div class="scena">
+    <picture>
+      <source media="(max-width:759px)" srcset="images/hero-mobilni.webp" width="730" height="600">
+      <img src="images/hero.webp" width="1920" height="600" fetchpriority="high" alt="Porodični Thermo Lux bazen u dvorištu kuće, delo Aqua Centra">
+    </picture>
+    <div class="ponuda tamno">
+      <p>Projektujemo i gradimo porodične i javne bazene od 2003. godine. Prvi izlazak na teren i idejno rešenje su besplatni.</p>
+      <div>
+        <a class="dugme" href="#upit">Zatražite besplatan izlazak na teren</a>
+        <a class="veza" href="#bazeni">Pogledajte tipove bazena</a>
+      </div>
+    </div>
+  </div>
+  <ul class="poverenje">
+    <li>Od 2003.</li>
+    <li>Besplatno idejno rešenje</li>
+    <li>Garancija na sve radove</li>
+    <li>Servis i podrška</li>
+  </ul>
+</section>
+
+<section class="tipovi svetlo" id="bazeni">
+  <header>
+    <h2>Četiri načina da izgradite bazen</h2>
+    <p>Uporedite tip, oblik, način izgradnje, opremljenost i cenu, pa izaberite ono što Vam odgovara. Ponudu prilagođavamo Vašem budžetu.</p>
+  </header>
+  <div class="niz">
+    <article class="tip">
+      <img class="puni" src="images/techno.webp" width="765" height="372" loading="lazy" alt="Techno bazen sa pogledom na jezero i drvenom oblogom oko vode">
+      <div class="opis">
+        <figure class="presek">
+          <svg viewBox="0 0 152 110" role="img" aria-label="Šematski presek: čelični panel sa kosim osloncem na betonskoj ploči"><use href="#zemlja"/><path fill="#1FB5C9" d="M74 22h78v72H74z"/><path fill="#B9B3A4" d="M28 94h124v16H28z"/><path fill="none" stroke="#0B3C5D" stroke-width="3" d="M66 18v76M66 30 42 94M54 62h12"/><path fill="#0B3C5D" d="M66 14h8v80h-8z"/></svg>
+          <figcaption>Presek zida: čelični panel</figcaption>
+        </figure>
+        <div>
+          <h3>Techno bazeni</h3>
+          <p>Prefabrikovani bazeni sa čeličnom, samonosećom, panelnom konstrukcijom.</p>
+          <a class="veza" href="#upit" data-tip="Techno bazen">Tražite ponudu za Techno</a>
+        </div>
+      </div>
+    </article>
+    <article class="tip">
+      <img class="puni" src="images/thermo.webp" width="1070" height="600" loading="lazy" alt="Thermo bazen sa plićom zonom, kamenom plažom i letnjikovcem">
+      <div class="opis">
+        <figure class="presek">
+          <svg viewBox="0 0 152 110" role="img" aria-label="Šematski presek: armirani beton između dva sloja termoizolacije"><use href="#zemlja"/><path fill="#1FB5C9" d="M86 22h66v72H86z"/><path fill="#B9B3A4" d="M28 94h124v16H28zM54 14h20v80H54z"/><path fill="#fff" stroke="#0B3C5D" stroke-width="1.5" d="M42 14h12v80H42zM74 14h12v80H74z"/><path stroke="#0B3C5D" stroke-width="1.5" d="M42 34h12M42 54h12M42 74h12M74 34h12M74 54h12M74 74h12"/><path fill="none" stroke="#0B3C5D" stroke-width="2" d="M60 16v86M68 16v86"/></svg>
+          <figcaption>Presek zida: beton u ISO-Thermo bloku</figcaption>
+        </figure>
+        <div>
+          <h3>Thermo bazeni</h3>
+          <p>Armirano-betonski bazeni sa oplatom od „ISO-Thermo“ bloka.</p>
+          <a class="veza" href="#upit" data-tip="Thermo bazen">Tražite ponudu za Thermo</a>
+        </div>
+      </div>
+    </article>
+    <article class="tip">
+      <img class="puni" src="images/ekonomik.webp" width="1240" height="600" loading="lazy" alt="Ovalni bazen Ekonomik okružen svetlim pločama">
+      <div class="opis">
+        <figure class="presek">
+          <svg viewBox="0 0 152 110" role="img" aria-label="Šematski presek: tanka profilisana limena oplata"><use href="#zemlja"/><path fill="#1FB5C9" d="M70 22h82v72H70z"/><path fill="#B9B3A4" d="M28 94h124v16H28z"/><path fill="none" stroke="#0B3C5D" stroke-width="3" d="M67 14q-6 5 0 10t0 10 0 10 0 10 0 10 0 10 0 10 0 10"/><path fill="#0B3C5D" d="M60 10h16v5H60z"/></svg>
+          <figcaption>Presek zida: limena oplata</figcaption>
+        </figure>
+        <div>
+          <h3>Bazeni Ekonomik</h3>
+          <p>Montažni bazeni sa limenom oplatom.</p>
+          <a class="veza" href="#upit" data-tip="Bazen Ekonomik">Tražite ponudu za Ekonomik</a>
+        </div>
+      </div>
+    </article>
+    <article class="tip">
+      <img class="puni" src="images/prirodni.webp" width="1030" height="600" loading="lazy" alt="Jezero za kupanje sa slapom i kamenom obalom u Subotici">
+      <div class="opis">
+        <figure class="presek">
+          <svg viewBox="0 0 152 110" role="img" aria-label="Šematski presek: kosa obala jezera sa kamenjem i biljem"><path fill="#1FB5C9" d="M30 26h122v84H30z"/><path fill="#CFC8B8" d="M0 22h32c14 4 18 20 36 24s22 34 46 38 24 4 38 4v22H0z"/><path fill="#8E8877" d="M24 24c0-9 16-9 17 0zM43 33c1-8 15-7 14 2zM86 66c1-8 15-8 15 5z"/><path fill="none" stroke="#0B3C5D" stroke-width="2" d="M64 45V12M70 46 76 14M58 42 53 16M76 48l9-26"/></svg>
+          <figcaption>Presek obale: prirodni nagib</figcaption>
+        </figure>
+        <div>
+          <h3>Prirodni bazeni</h3>
+          <p>Jezera sa bazenskim sistemom za prečišćavanje.</p>
+          <a class="veza" href="#upit" data-tip="Prirodni bazen">Tražite ponudu za prirodni bazen</a>
+        </div>
+      </div>
+    </article>
+  </div>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><g id="zemlja"><path fill="#EFEBE1" d="M0 22h74v88H0z"/><path stroke="#B9B3A4" d="M0 38 16 22M0 60 38 22M0 82l42-42M0 104l42-42M16 110l26-26"/></g></defs></svg>
+</section>
+
+<section class="rad" id="izgradnja">
+  <h2>Kako radimo</h2>
+  <ol class="stepenice">
+    <li style="--n:0"><span class="broj" aria-hidden="true">1</span><div class="blok"><h3>Javite nam se</h3><p>Pošaljete upit ili pozovete i kažete nam šta želite.</p></div></li>
+    <li style="--n:1"><span class="broj" aria-hidden="true">2</span><div class="blok"><h3>Dolazimo na teren</h3><p>Merimo i snimamo teren. Prvi izlazak je besplatan.</p></div></li>
+    <li style="--n:2"><span class="broj" aria-hidden="true">3</span><div class="blok"><h3>Dobijate rešenje i ponudu</h3><p>Izrađujemo idejno rešenje i ponudu prema Vašem budžetu.</p></div></li>
+    <li style="--n:3"><span class="broj" aria-hidden="true">4</span><div class="blok"><h3>Gradimo i puštamo u rad</h3><p>Po završetku ostajemo uz Vas kao servisna podrška.</p></div></li>
+  </ol>
+  <div class="saradnja">
+    <div class="tekst">
+      <h3>„Ključ u ruke“ ili deo posla uradite sami</h3>
+      <p>Možemo da izvedemo sve, od iskopa do punjenja bazena. Ako želite da smanjite trošak, deo zemljanih i građevinskih radova izvodite u sopstvenoj režiji, po našim uputstvima.</p>
+      <p class="putni">Van Beograda naplaćujemo samo putni trošak. Iznos znate pre dolaska, a odbijamo ga od ugovorene sume ako prihvatite ponudu.</p>
+    </div>
+    <div class="gradiliste">
+      <figure><img src="images/trasiranje.webp" width="600" height="400" loading="lazy" alt="Obeleženi obris budućeg bazena na travnjaku"><figcaption>Obeležavanje iskopa</figcaption></figure>
+      <figure><img src="images/iskop.webp" width="600" height="400" loading="lazy" alt="Bager kopa jamu za bazen ispred kuće"><figcaption>Iskop</figcaption></figure>
+      <figure><img src="images/armiranje.webp" width="600" height="400" loading="lazy" alt="Radnici postavljaju armaturu na dnu iskopa"><figcaption>Armiranje ploče</figcaption></figure>
+      <figure><img src="images/betoniranje.webp" width="600" height="400" loading="lazy" alt="Betoniranje temeljne ploče bazena"><figcaption>Betoniranje</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="zasto" id="o-nama">
+  <div class="slika"><img src="images/vece.webp" width="766" height="392" loading="lazy" alt="Osvetljen bazen sa okruglom hidromasažnom zonom u sumrak"></div>
+  <div class="sadrzaj">
+    <h2>Zašto Aqua Centar</h2>
+    <p class="firma">Bazene projektujemo i gradimo od 2003. godine, sa sedištem na Novom Beogradu.</p>
+    <dl>
+      <dt>Pažnja na detalje</dt><dd>Posvećeni smo i najsitnijim detaljima, jer od njih zavise kvalitet i izgled bazena.</dd>
+      <dt>Jasna komunikacija</dt><dd>Stručno i dosledno objašnjavamo svaku mogućnost pre nego što odlučite.</dd>
+      <dt>Realne garancije</dt><dd>Garancija važi za ugrađenu bazensku tehniku i za sve izvedene radove.</dd>
+      <dt>Stalna podrška</dt><dd>Naši serviseri Vas savetuju o održavanju i radu bazena i posle izgradnje.</dd>
+    </dl>
+  </div>
+</section>
+
+<section class="usluge svetlo">
+  <h2>Rekonstrukcija, oprema i sve oko bazena</h2>
+
+  <div class="rekon" id="rekonstrukcija">
+    <div>
+      <h3>Rekonstrukcija bazena</h3>
+      <p>Stari bazen vraćamo u funkciju: saniramo konstrukciju i hidroizolaciju, menjamo zastarelu tehniku i osvežavamo izgled.</p>
+      <a class="veza" href="#upit" data-tip="Rekonstrukcija postojećeg bazena">Pošaljite upit za rekonstrukciju</a>
+    </div>
+    <figure><img src="images/rekonstrukcija-pre.webp" width="534" height="300" loading="lazy" alt="Staro, prazno betonsko korito bazena pre rekonstrukcije"><figcaption>Pre</figcaption></figure>
+    <figure><img class="puni" src="images/rekonstrukcija-posle.webp" width="534" height="300" loading="lazy" alt="Isti bazen posle rekonstrukcije, napunjen vodom"><figcaption>Posle</figcaption></figure>
+  </div>
+
+  <div class="opustanje">
+    <article>
+      <img src="images/kade.webp" width="1000" height="492" loading="lazy" alt="Hidromasažna kada u dvorištu">
+      <div><h3>Hidromasažne kade</h3></div>
+    </article>
+    <article>
+      <img src="images/saune.webp" width="1000" height="517" loading="lazy" alt="Unutrašnjost saune obložene drvetom">
+      <div><h3>Saune</h3><p>Finske i infracrvene saune.</p></div>
+    </article>
+  </div>
+
+  <div class="oprema" id="oprema">
+    <h3>Bazenska oprema</h3>
+    <p>Pomažemo Vam da izaberete opremu prema veličini bazena i količini vode.</p>
+    <ul>
+      <li><img src="images/oprema-pumpa.webp" width="429" height="220" loading="lazy" alt=""><strong>Pumpe</strong> Različitog protoka i jačine.</li>
+      <li><img src="images/oprema-filter.webp" width="341" height="320" loading="lazy" alt=""><strong>Filteri</strong> Za kristalno čistu vodu.</li>
+      <li><img src="images/oprema-automatika.webp" width="309" height="320" loading="lazy" alt=""><strong>Automatsko doziranje</strong> Lakše održavanje vode.</li>
+      <li><img src="images/oprema-bazenski-lajner.webp" width="480" height="266" loading="lazy" alt=""><strong>Lajneri</strong> Hidroizolacija u više boja i dezena.</li>
+      <li><img src="images/oprema-reflektor.webp" width="281" height="273" loading="lazy" alt=""><strong>Rasveta</strong> Halogeni i LED reflektori.</li>
+      <li><img src="images/oprema-toplotna-pumpa.webp" width="324" height="335" loading="lazy" alt=""><strong>Grejanje vode</strong> Za dužu sezonu kupanja.</li>
+    </ul>
+  </div>
+
+  <div class="dvoriste">
+    <div><h3>Uređenje prostora</h3><p>Uz bazen sređujemo i dvorište oko njega, od sadnje do zalivanja.</p></div>
+    <figure><img src="images/hortikultura.webp" width="300" height="190" loading="lazy" alt="Uređen vrt sa četinarima i cvećem"><figcaption>Hortikultura</figcaption></figure>
+    <figure><img src="images/vodene-povrsine.webp" width="300" height="190" loading="lazy" alt="Jezerce sa kamenim slapom"><figcaption>Vodene površine</figcaption></figure>
+    <figure><img src="images/automatsko-zalivanje.webp" width="300" height="190" loading="lazy" alt="Prskalice automatskog sistema za zalivanje"><figcaption>Automatsko zalivanje</figcaption></figure>
+  </div>
+</section>
+
+<section class="galerija tamno" id="galerija">
+  <h2>Izvedeni radovi</h2>
+  <div class="filteri" role="group" aria-label="Filter galerije">
+    <button aria-pressed="true" data-f="">Sve</button>
+    <button aria-pressed="false" data-f="techno">Techno</button>
+    <button aria-pressed="false" data-f="lux">Lux</button>
+    <button aria-pressed="false" data-f="ekonomik">Ekonomik</button>
+    <button aria-pressed="false" data-f="prirodni">Prirodni bazeni</button>
+    <button aria-pressed="false" data-f="rekonstrukcija">Rekonstrukcija</button>
+  </div>
+  <ul class="radovi">
+    <li data-k="techno"><a href="images/galerija/techno-sabac.webp"><span class="okvir"><img src="images/galerija/techno-sabac.webp" width="765" height="482" loading="lazy" alt="Techno bazen 10 × 5 × 1,5 m, Šabac"></span><strong>Techno bazen 10 × 5 × 1,5 m</strong><small>Šabac</small></a></li>
+    <li data-k="lux"><a href="images/galerija/lux-slankamen.webp"><span class="okvir"><img src="images/galerija/lux-slankamen.webp" width="1200" height="676" loading="lazy" alt="Thermo Lux bazen 10 × 4 m, Slankamen"></span><strong>Thermo Lux bazen 10 × 4 m</strong><small>Slankamen</small></a></li>
+    <li data-k="techno"><a href="images/galerija/techno-vrsac.webp"><span class="okvir"><img src="images/galerija/techno-vrsac.webp" width="400" height="250" loading="lazy" alt="Techno bazen 8 × 4 × 1,5 m sa polukružnim đakuzijem, Vršac"></span><strong>Techno bazen 8 × 4 × 1,5 m sa polukružnim đakuzijem</strong><small>Vršac</small></a></li>
+    <li data-k="ekonomik"><a href="images/galerija/ekonomik-karlovac.webp"><span class="okvir"><img src="images/galerija/ekonomik-karlovac.webp" width="400" height="250" loading="lazy" alt="Bazen Ekonomik 8 × 4 × 1,5 m, Banatski Karlovac"></span><strong>Bazen Ekonomik 8 × 4 × 1,5 m</strong><small>Banatski Karlovac</small></a></li>
+    <li data-k="prirodni"><a href="images/galerija/jezero-beograd.webp"><span class="okvir"><img src="images/galerija/jezero-beograd.webp" width="400" height="250" loading="lazy" alt="Prirodni bazen za kupanje, Beograd"></span><strong>Prirodni bazen za kupanje</strong><small>Beograd</small></a></li>
+    <li data-k="techno"><a href="images/galerija/techno-visnjica.webp"><span class="okvir"><img src="images/galerija/techno-visnjica.webp" width="765" height="482" loading="lazy" alt="Techno bazen sa slapom, Višnjica"></span><strong>Techno bazen sa slapom</strong><small>Višnjica</small></a></li>
+    <li data-k="rekonstrukcija"><a href="images/galerija/rekonstrukcija-petrovac.webp"><span class="okvir"><img src="images/galerija/rekonstrukcija-petrovac.webp" width="400" height="250" loading="lazy" alt="Rekonstrukcija unutrašnjeg bazena, Petrovac"></span><strong>Rekonstrukcija unutrašnjeg bazena</strong><small>Petrovac</small></a></li>
+    <li data-k="lux"><a href="images/galerija/lux-vojka.webp"><span class="okvir"><img src="images/galerija/lux-vojka.webp" width="400" height="250" loading="lazy" alt="Thermo Lux bazen 10 × 5 × 1,5 m, Vojka"></span><strong>Thermo Lux bazen 10 × 5 × 1,5 m</strong><small>Vojka</small></a></li>
+    <li data-k="techno"><a href="images/galerija/techno-barajevo.webp"><span class="okvir"><img src="images/galerija/techno-barajevo.webp" width="1200" height="741" loading="lazy" alt="Techno bazen, Barajevo"></span><strong>Techno bazen</strong><small>Barajevo</small></a></li>
+    <li data-k="techno"><a href="images/galerija/techno-slankamen.webp"><span class="okvir"><img src="images/galerija/techno-slankamen.webp" width="765" height="482" loading="lazy" alt="Techno bazen, Slankamen"></span><strong>Techno bazen</strong><small>Slankamen</small></a></li>
+    <li data-k="techno"><a href="images/galerija/techno-unutrasnji.webp"><span class="okvir"><img src="images/galerija/techno-unutrasnji.webp" width="400" height="250" loading="lazy" alt="Unutrašnji Techno bazen 10 × 4 × 1,5 m"></span><strong>Unutrašnji Techno bazen 10 × 4 × 1,5 m</strong></a></li>
+    <li data-k="techno"><a href="images/galerija/techno-11x4.webp"><span class="okvir"><img src="images/galerija/techno-11x4.webp" width="400" height="250" loading="lazy" alt="Techno bazen 11 × 4 × 1,5 m"></span><strong>Techno bazen 11 × 4 × 1,5 m</strong></a></li>
+    <li data-k="techno"><a href="images/galerija/techno-10x5.webp"><span class="okvir"><img src="images/galerija/techno-10x5.webp" width="400" height="250" loading="lazy" alt="Techno bazen 10 × 5 × 1,5 m"></span><strong>Techno bazen 10 × 5 × 1,5 m</strong></a></li>
+    <li data-k="techno"><a href="images/galerija/techno-10x4.webp"><span class="okvir"><img src="images/galerija/techno-10x4.webp" width="400" height="250" loading="lazy" alt="Techno bazen 10 × 4 × 1,5 m sa kupolom"></span><strong>Techno bazen 10 × 4 × 1,5 m sa kupolom</strong></a></li>
+    <li data-k="lux"><a href="images/galerija/lux-novi-sad.webp"><span class="okvir"><img src="images/galerija/lux-novi-sad.webp" width="400" height="250" loading="lazy" alt="Thermo Lux bazen 12 × 6 × 1,5 m, Novi Sad"></span><strong>Thermo Lux bazen 12 × 6 × 1,5 m</strong><small>Novi Sad</small></a></li>
+    <li data-k="lux"><a href="images/galerija/lux-pancevo.webp"><span class="okvir"><img src="images/galerija/lux-pancevo.webp" width="400" height="250" loading="lazy" alt="Thermo Lux bazen 8 × 4 × 1,75 m, Pančevo"></span><strong>Thermo Lux bazen 8 × 4 × 1,75 m</strong><small>Pančevo</small></a></li>
+    <li data-k="lux"><a href="images/galerija/lux-srebrno-jezero.webp"><span class="okvir"><img src="images/galerija/lux-srebrno-jezero.webp" width="400" height="250" loading="lazy" alt="Thermo bazen 8 × 4 × 1,5 m, Srebrno jezero"></span><strong>Thermo bazen 8 × 4 × 1,5 m</strong><small>Srebrno jezero</small></a></li>
+    <li data-k="lux"><a href="images/galerija/lux-surduk.webp"><span class="okvir"><img src="images/galerija/lux-surduk.webp" width="400" height="250" loading="lazy" alt="Thermo Lux bazen 9 × 4,5 × 1,5 m, Surduk"></span><strong>Thermo Lux bazen 9 × 4,5 × 1,5 m</strong><small>Surduk</small></a></li>
+    <li data-k="lux"><a href="images/galerija/lux-vojka-2.webp"><span class="okvir"><img src="images/galerija/lux-vojka-2.webp" width="400" height="250" loading="lazy" alt="Thermo Lux bazen 9 × 4 × 1,5 m, Vojka"></span><strong>Thermo Lux bazen 9 × 4 × 1,5 m</strong><small>Vojka</small></a></li>
+    <li data-k="ekonomik"><a href="images/galerija/ekonomik-zabrega.webp"><span class="okvir"><img src="images/galerija/ekonomik-zabrega.webp" width="600" height="400" loading="lazy" alt="Bazen Ekonomik 8 × 4 × 1,5 m, Zabrega"></span><strong>Bazen Ekonomik 8 × 4 × 1,5 m</strong><small>Zabrega</small></a></li>
+    <li data-k="ekonomik"><a href="images/galerija/ekonomik-lisicji-potok.webp"><span class="okvir"><img src="images/galerija/ekonomik-lisicji-potok.webp" width="400" height="250" loading="lazy" alt="Bazen Ekonomik 7 × 3,5 × 1,5 m, Lisičji potok"></span><strong>Bazen Ekonomik 7 × 3,5 × 1,5 m</strong><small>Lisičji potok</small></a></li>
+    <li data-k="ekonomik"><a href="images/galerija/ekonomik-5m.webp"><span class="okvir"><img src="images/galerija/ekonomik-5m.webp" width="400" height="250" loading="lazy" alt="Bazen Ekonomik, prečnik 5 m, Beograd"></span><strong>Bazen Ekonomik, prečnik 5 m</strong><small>Beograd</small></a></li>
+    <li data-k="ekonomik"><a href="images/galerija/ekonomik-4m.webp"><span class="okvir"><img src="images/galerija/ekonomik-4m.webp" width="400" height="250" loading="lazy" alt="Bazen Ekonomik, prečnik 4 m, Beograd"></span><strong>Bazen Ekonomik, prečnik 4 m</strong><small>Beograd</small></a></li>
+    <li data-k="prirodni"><a href="images/galerija/jezero-subotica.webp"><span class="okvir"><img src="images/galerija/jezero-subotica.webp" width="600" height="400" loading="lazy" alt="Jezero za kupanje 50 × 25 m, Subotica"></span><strong>Jezero za kupanje 50 × 25 m</strong><small>Subotica</small></a></li>
+    <li data-k="prirodni"><a href="images/galerija/jezero-goc.webp"><span class="okvir"><img src="images/galerija/jezero-goc.webp" width="400" height="250" loading="lazy" alt="Jezero za kupanje 10 × 5 m, Goč"></span><strong>Jezero za kupanje 10 × 5 m</strong><small>Goč</small></a></li>
+    <li data-k="rekonstrukcija"><a href="images/galerija/rekonstrukcija-vrsac.webp"><span class="okvir"><img src="images/galerija/rekonstrukcija-vrsac.webp" width="400" height="250" loading="lazy" alt="Rekonstrukcija spoljnog bazena, Vršac"></span><strong>Rekonstrukcija spoljnog bazena</strong><small>Vršac</small></a></li>
+  </ul>
+  <button class="dugme jos" hidden>Prikažite sve radove</button>
+  <p class="skriveno" role="status" id="brojradova"></p>
+</section>
+
+<dialog class="pregled" aria-label="Pregled fotografije">
+  <img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt="">
+  <div class="traka">
+    <p aria-live="polite"></p>
+    <button data-k="-1" aria-label="Prethodna fotografija"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="m15 4-8 8 8 8"/></svg></button>
+    <button data-k="1" aria-label="Sledeća fotografija"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="m9 4 8 8-8 8"/></svg></button>
+  </div>
+  <button class="zatvori">Zatvorite</button>
+</dialog>
+
+<section class="brendovi">
+  <h2>Ugrađujemo opremu proizvođača</h2>
+  <ul><li>AstralPool</li><li>Cepex</li><li>CPA Piscine</li><li>Elbe</li><li>Renolit</li><li>Thermo-Block</li></ul>
+</section>
+
+<section class="kontakt" id="kontakt">
+  <h2>Recite nam gde i kakav bazen želite</h2>
+  <p>Prvi izlazak na teren, merenje i idejno rešenje su besplatni.</p>
+    <dl class="podaci">
+    <div><dt>Mobilni</dt><dd><a href="tel:+381612211091">+381 61 22 11 091</a><br><a href="tel:+381638107404">+381 63 81 07 404</a></dd></div>
+    <div><dt>Telefon/Fax</dt><dd><a href="tel:+381112278052">+381 11 22 78 052</a></dd></div>
+    <div><dt>Email</dt><dd><a href="mailto:office@aquacentar.rs">office@aquacentar.rs</a></dd></div>
+    <div><dt>Adresa</dt><dd>Jurija Gagarina 84/1<br>11073 Novi Beograd</dd></div>
+  </dl>
+  <div class="dva">
+    <div>
+
+      <fieldset class="skica">
+        <legend>Skicirajte svoj bazen</legend>
+        <svg viewBox="0 0 480 290" role="img" aria-labelledby="mere">
+          <defs><pattern id="mreza" width="26" height="26" patternUnits="userSpaceOnUse"><path fill="none" stroke="#fff" stroke-opacity=".16" d="M26 0H0v26"/></pattern></defs>
+          <path fill="url(#mreza)" d="M0 0h480v290H0z"/>
+          <rect id="ploca" fill="none" stroke="#F7F5F0" stroke-width="7"/>
+          <rect id="voda" fill="#1FB5C9"/>
+          <g fill="none" stroke="#fff" stroke-width="1.5"><path id="kotaD"/><path id="kotaS"/></g>
+          <g fill="#fff" font-family="Red Hat Display,sans-serif" font-weight="700" font-size="17"><text id="tD" text-anchor="middle"/><text id="tS"/></g>
+        </svg>
+        <output id="mere"></output>
+        <div class="klizaci">
+          <label>Oblik<select id="oblik"><option>Pravougaoni</option><option>Ovalni</option><option>Okrugli</option></select></label>
+          <label><span id="natD">Dužina</span> <b id="vD"></b><input type="range" id="d" min="4" max="15" step="0.5" value="8"></label>
+          <label id="poljeS">Širina <b id="vS"></b><input type="range" id="s" min="2" max="7" step="0.5" value="4"></label>
+          <label>Dubina <b id="vH"></b><input type="range" id="h" min="1.2" max="2" step="0.05" value="1.5"></label>
+        </div>
+      </fieldset>
+    </div>
+
+    <form class="upit" id="upit" novalidate>
+      <div><label for="ime">Ime</label><input class="polje" id="ime" name="Ime" autocomplete="name" required aria-describedby="g-ime"><p class="greska" id="g-ime"></p></div>
+      <div><label for="telefon">Telefon</label><input class="polje" id="telefon" name="Telefon" type="tel" autocomplete="tel" required aria-describedby="g-telefon"><p class="greska" id="g-telefon"></p></div>
+      <div class="ceo"><label for="email">Email (nije obavezno)</label><input class="polje" id="email" name="Email" type="email" autocomplete="email" aria-describedby="g-email"><p class="greska" id="g-email"></p></div>
+      <div><label for="tip">Tip bazena</label>
+        <select class="polje" id="tip" name="Tip bazena">
+          <option>Potreban mi je savet</option><option>Techno bazen</option><option>Thermo bazen</option><option>Bazen Ekonomik</option><option>Prirodni bazen</option><option>Rekonstrukcija postojećeg bazena</option>
+        </select></div>
+      <div><label for="lokacija">Lokacija terena</label><input class="polje" id="lokacija" name="Lokacija terena" autocomplete="address-level2"></div>
+      <div class="ceo"><label for="poruka">Poruka</label><textarea class="polje" id="poruka" name="Poruka"></textarea></div>
+      <label class="ceo kvacica"><input type="checkbox" id="saskicom"><span>Dodajte mere sa skice uz upit</span></label>
+      <div class="ceo"><button class="dugme">Pošaljite upit</button></div>
+      <p class="ceo napomena">Podatke koristimo samo da odgovorimo na upit.</p>
+      <div class="ceo stanje" role="status" hidden></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="podnozje tamno">
+  <div class="red">
+    <div>
+      <img src="images/logo.png" width="274" height="37" alt="Aqua Centar" loading="lazy">
+      <p>Projektovanje, izgradnja i rekonstrukcija bazena, bazenska oprema i uređenje prostora.</p>
+    </div>
+    <ul>
+      <li><a href="#bazeni">Bazeni</a></li><li><a href="#izgradnja">Izgradnja</a></li><li><a href="#rekonstrukcija">Rekonstrukcija</a></li><li><a href="#oprema">Oprema</a></li><li><a href="#galerija">Galerija</a></li>
+    </ul>
+    <address>
+      Jurija Gagarina 84/1<br>11073 Novi Beograd<br>
+      <a href="tel:+381112278052">+381 11 22 78 052</a><br><a href="tel:+381612211091">+381 61 22 11 091</a><br><a href="tel:+381638107404">+381 63 81 07 404</a><br><a href="mailto:office@aquacentar.rs">office@aquacentar.rs</a>
+    </address>
+    <ul>
+      <li><a href="https://www.facebook.com/aquacentar" rel="noopener" target="_blank">Facebook</a></li><li><a href="https://www.youtube.com/aquacbg" rel="noopener" target="_blank">YouTube</a></li>
+    </ul>
+  </div>
+  <div class="dno"><span>© 2003–2026 Aqua Centar</span></div>
+</footer>
+
+<a class="dugme pozovi" href="tel:+381612211091"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 2 10 7.6 7.7 10a14 14 0 0 0 6.3 6.3l2.4-2.3 5.6 3.4-1 4.6C11 22.300 1.700 13 2 3z"/></svg>Pozovite</a>
+
+<script>
+(() => {
+  const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+
+  // Meni
+  const meni = $('#meni'), otvori = $('.otvori');
+  const postavi = o => { meni.classList.toggle('otvoren', o); otvori.setAttribute('aria-expanded', o); $('span', otvori).textContent = o ? 'Zatvorite' : 'Meni'; };
+  otvori.onclick = () => postavi(!meni.classList.contains('otvoren'));
+  meni.onclick = e => { if (e.target.closest('a')) postavi(false); };
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && meni.classList.contains('otvoren')) { postavi(false); otvori.focus(); } });
+
+  // Otkrivanje slika pri skrolu
+  const io = new IntersectionObserver(l => l.forEach(x => { if (x.isIntersecting) { x.target.classList.add('vidi'); io.unobserve(x.target); } }), { threshold: .2 });
+  $$('.puni,.stepenice').forEach(x => io.observe(x));
+
+  // Dugme „Pozovite“ se sklanja dok je kontakt na ekranu
+  new IntersectionObserver(l => $('.pozovi').classList.toggle('sakrij', l[0].isIntersecting)).observe($('.kontakt .dva'));
+
+  // Galerija
+  const stavke = $$('.radovi li'), jos = $('.jos'), PRVIH = matchMedia('(min-width:760px) and (max-width:1099px)').matches ? 9 : 8;
+  let filter = '', sve = false;
+  const prikazi = () => {
+    let n = 0;
+    stavke.forEach(li => { const ok = !filter || li.dataset.k === filter; if (ok) n++; li.hidden = !ok || (!filter && !sve && n > PRVIH); });
+    jos.hidden = !!filter || sve;
+    return stavke.filter(li => !li.hidden).length;
+  };
+  prikazi();
+  $$('.filteri button').forEach(b => b.onclick = () => {
+    $$('.filteri button').forEach(x => x.setAttribute('aria-pressed', x === b));
+    filter = b.dataset.f; sve = false;
+    $('#brojradova').textContent = 'Prikazano fotografija: ' + prikazi();
+  });
+  jos.onclick = () => { sve = true; prikazi(); $('a', stavke[PRVIH]).focus(); };
+
+  // Pregled fotografije
+  const pregled = $('.pregled'), slika = $('img', pregled), natpis = $('p', pregled);
+  let lista = [], i = 0, polazna;
+  const stavi = k => {
+    i = (k + lista.length) % lista.length;
+    const a = lista[i]; slika.src = a.href; slika.alt = $('img', a).alt;
+    natpis.textContent = [$('strong', a), $('small', a)].filter(Boolean).map(x => x.textContent).join(', ') + ' (' + (i + 1) + '/' + lista.length + ')';
+  };
+  $('.radovi').onclick = e => {
+    const a = e.target.closest('a'); if (!a) return;
+    e.preventDefault(); polazna = a;
+    lista = stavke.filter(li => !li.hidden).map(li => $('a', li));
+    stavi(lista.indexOf(a)); pregled.showModal();
+  };
+  $$('[data-k]', pregled).filter(b => b.tagName === 'BUTTON').forEach(b => b.onclick = () => stavi(i + +b.dataset.k));
+  $('.zatvori').onclick = () => pregled.close();
+  pregled.onclick = e => { if (e.target === pregled) pregled.close(); };
+  pregled.onkeydown = e => { if (e.key === 'ArrowRight') stavi(i + 1); if (e.key === 'ArrowLeft') stavi(i - 1); };
+  pregled.onclose = () => polazna && polazna.focus();
+  let x0 = null;
+  pregled.addEventListener('touchstart', e => x0 = e.touches[0].clientX, { passive: true });
+  pregled.addEventListener('touchend', e => { const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 50) stavi(i + (dx < 0 ? 1 : -1)); });
+
+  // Skica bazena, 26 px = 1 m
+  const br = (n, z = 2) => n.toLocaleString('sr-Latn-RS', { maximumFractionDigits: z });
+  const na = (el, o) => { for (const k in o) el.setAttribute(k, o[k]); };
+  let mere = '';
+  const crtaj = () => {
+    const oblik = $('#oblik').value, krug = oblik === 'Okrugli';
+    $('#d').min = krug ? 2 : 4; $('#d').max = krug ? 8 : 15;
+    const d = +$('#d').value, h = +$('#h').value, s = krug ? d : Math.min(+$('#s').value, d);
+    const w = d * 26, v = s * 26, x = (450 - w) / 2, y = (260 - v) / 2 + 2, r = oblik === 'Pravougaoni' ? 0 : v / 2;
+    na($('#voda'), { x, y, width: w, height: v, rx: r }); na($('#ploca'), { x: x - 4, y: y - 4, width: w + 8, height: v + 8, rx: r && r + 4 });
+    const yk = y + v + 20, xk = x + w + 18;
+    $('#kotaD').setAttribute('d', `M${x} ${yk}h${w}M${x} ${yk - 6}v12M${x + w} ${yk - 6}v12`);
+    $('#kotaS').setAttribute('d', krug ? '' : `M${xk} ${y}v${v}M${xk - 6} ${y}h12M${xk - 6} ${y + v}h12`);
+    na($('#tD'), { x: x + w / 2, y: yk + 21 }); $('#tD').textContent = br(d) + ' m';
+    na($('#tS'), { x: xk + 9, y: y + v / 2 + 6 }); $('#tS').textContent = krug ? '' : br(s) + ' m';
+    const p = oblik === 'Pravougaoni' ? d * s : (d - s) * s + Math.PI * s * s / 4;
+    $('#poljeS').hidden = krug; $('#natD').textContent = krug ? 'Prečnik' : 'Dužina';
+    $('#vD').textContent = br(d) + ' m'; $('#vS').textContent = br(s) + ' m'; $('#vH').textContent = br(h) + ' m';
+    const rez = `površina vode oko ${br(p, 0)}\u00a0m², zapremina oko ${br(p * h, 0)}\u00a0m³`;
+    $('#mere').textContent = rez[0].toUpperCase() + rez.slice(1);
+    mere = `${oblik} bazen, ` + (krug ? `prečnik ${br(d)} m` : `${br(d)} × ${br(s)} m`) + `, dubina ${br(h)} m, ${rez}`;
+  };
+  $('.skica').addEventListener('input', () => { crtaj(); $('#saskicom').checked = true; });
+  crtaj();
+
+  // Upit
+  $$('[data-tip]').forEach(a => a.addEventListener('click', () => $('#tip').value = a.dataset.tip));
+  const forma = $('#upit'), stanje = $('.stanje');
+  const proveri = {
+    ime: v => v.trim() ? '' : 'Upišite ime.',
+    telefon: v => v.replace(/\D/g, '').length >= 6 ? '' : 'Upišite broj telefona da bismo mogli da Vas pozovemo.',
+    email: v => !v.trim() || /^\S+@\S+\.\S+$/.test(v.trim()) ? '' : 'Proverite email adresu, na primer ime@primer.rs.'
+  };
+  const oceni = id => { const el = $('#' + id), g = proveri[id](el.value); $('#g-' + id).textContent = g; el.setAttribute('aria-invalid', !!g); return !g; };
+  Object.keys(proveri).forEach(id => $('#' + id).addEventListener('input', () => { if ($('#' + id).getAttribute('aria-invalid') === 'true') oceni(id); }));
+  // Upit se otvara u mejl programu posetioca, pa sajt radi i bez servera (GitHub Pages).
+  forma.onsubmit = e => {
+    e.preventDefault();
+    const lose = Object.keys(proveri).filter(id => !oceni(id));
+    if (lose.length) { stanje.hidden = true; $('#' + lose[0]).focus(); return; }
+    const redovi = [...new FormData(forma)].filter(([, v]) => v.trim()).map(([k, v]) => k + ': ' + v.trim());
+    if ($('#saskicom').checked) redovi.push('Mere sa skice: ' + mere);
+    const telo = redovi.join('\n').replace(/\r?\n/g, '\r\n');
+    location.href = 'mailto:office@aquacentar.rs?subject=' + encodeURIComponent('Upit sa sajta – ' + $('#tip').value) + '&body=' + encodeURIComponent(telo);
+    stanje.hidden = false;
+    stanje.innerHTML = '<p>Upit smo pripremili u Vašem mejl programu. Ostaje samo da ga tamo pošaljete.</p><p>Ako se ništa nije otvorilo, pozovite <a href="tel:+381612211091">+381 61 22 11 091</a> ili kopirajte tekst i pošaljite ga na office@aquacentar.rs.</p><button type="button" class="veza">Kopirajte tekst upita</button>';
+    $('button', stanje).onclick = async ev => { try { await navigator.clipboard.writeText(telo); ev.target.textContent = 'Tekst je kopiran'; } catch { ev.target.textContent = 'Kopiranje nije uspelo, pozovite nas'; } };
+  };
+})();
+</script>
+</body>
+</html>
